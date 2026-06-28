@@ -1,92 +1,151 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>WebStudio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traditional Artisax Bakery</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <div class="container nav">
-        <h1 class="logo">WebStudio</h1>
-        <nav>
-            <a href="#">Студія</a>
-             <a href="portfolio.html">Портфоліо</a>
-            <a href="#">Контакти</a>
+    <section class="hero-section">
+        <img src="images/hero-bg.jpg" alt="Bakery Background" class="bg-image">
+        
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="index2.html">About Us</a>
+            <a href="#menu">Menu</a> <a href="#">Contact Us</a>
         </nav>
-        <div class="contact">info@webstudio.com</div>
-    </div>
-</header>
 
-<section class="hero">
-    <h2>ЕФЕКТИВНІ РІШЕННЯ ДЛЯ<br>ВАШОГО БІЗНЕСУ</h2>
-    <button>Замовити послугу</button>
-</section>
-
-<section class="features container">
-    <div class="feature">
-        <h3>УВАГА ДО ДЕТАЛЕЙ</h3>
-        <p>Ідейні міркування допомагають розробити ефективні рішення</p>
-    </div>
-    <div class="feature">
-        <h3>ПУНКТУАЛЬНІСТЬ</h3>
-        <p>Завжди виконуємо завдання вчасно</p>
-    </div>
-    <div class="feature">
-        <h3>ПЛАНУВАННЯ</h3>
-        <p>Чітка стратегія розвитку</p>
-    </div>
-    <div class="feature">
-        <h3>СУЧАСНІ ТЕХНОЛОГІЇ</h3>
-        <p>Використовуємо новітні інструменти</p>
-    </div>
-</section>
-
-<section class="work container">
-    <h2>Чим ми займаємося</h2>
-    <div class="images">
-        <img src="images/img1.jpg">
-        <img src="images/img2.jpg">
-        <img src="images/img3.jpg">
-    </div>
-</section>
-
-<section class="team">
-    <div class="container">
-        <h2>Наша команда</h2>
-        <div class="team-grid">
-            <div class="member">
-                <img src="images/team1.jpg">
-                <h4>Ігор Дем'яненко</h4>
-                <p>Product Designer</p>
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>TRADITIONAL<br>BAKERY</h1>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+                
+                <a href="#menu" class="btn-shop-link">
+                    <button class="btn-shop">SHOP NOW</button>
+                </a>
             </div>
-            <div class="member">
-                <img src="images/team2.jpg">
-                <h4>Ольга Рєпіна</h4>
-                <p>Frontend Developer</p>
-            </div>
-            <div class="member">
-                <img src="images/team3.jpg">
-                <h4>Микола Тарасов</h4>
-                <p>Marketing</p>
-            </div>
-            <div class="member">
-                <img src="images/team4.jpg">
-                <h4>Михайло Єрмаков</h4>
-                <p>UI Designer</p>
+
+            <div class="products-grid">
+                <div class="product-card bg-dark">
+                    <img src="images/cookies.png" alt="Cookies" class="product-img">
+                    <div class="product-info">
+                        <span class="price">$8.00</span>
+                        <h3>American Cookie</h3>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-dark">
+                    <img src="images/Croissant.png" alt="Croissant" class="product-img">
+                    <div class="product-info">
+                        <span class="price">$4.00</span>
+                        <h3>Crushed with chocolate</h3>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-yellow">
+                    <img src="images/pie.png" alt="Pie" class="product-img">
+                    <div class="product-info">
+                        <span class="price">$4.00</span>
+                        <h3>Blackberry pie</h3>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<footer>
-    <div class="container">
-        <h3>WebStudio</h3>
-        <p>м. Київ, пр-т Лесі Українки, 26</p>
-        <p>info@webstudio.com</p>
-    </div>
-</footer>
+    <section class="menu-section" id="menu">
+        <h2 class="menu-title">Our Menu</h2>
+        
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-card">
+                    <img src="images/menu-breads.png" alt="Bread">
+                    <span class="category-name">Breads</span>
+                </div>
+                <button class="btn-order">Order </button>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-card">
+                    <img src="images/menu-bakery.png" alt="Croissant">
+                    <span class="category-name">Bekary</span>
+                </div>
+                <button class="btn-order">Order </button>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-card">
+                    <img src="images/menu-cakes.png" alt="Sweet Bun">
+                    <span class="category-name">Cakes & Capcakes</span>
+                </div>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-card">
+                    <img src="images/menu-cookies.png" alt="Cake">
+                    <span class="category-name">Coockies&Pretzels</span>
+                </div>
+                <button class="btn-order">Order</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="quality-section">
+        <h2 class="quality-title">Quality our bakery</h2>
+        
+        <div class="quality-container-horizontal">
+            <div class="quality-card card-up">
+                <img src="images/menu-breads.png" alt="Fresh Bread" class="quality-food-img">
+                <div class="quality-info-box">
+                    <ol>
+                        <li>Flour with fresh wheat</li>
+                        <li>New drozzhi</li>
+                        <li>Fresh eggs</li>
+                        <li>Water from the well</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="quality-card card-center">
+                <img src="images/food-cookies.png" alt="Cookies" class="quality-food-img">
+                <div class="quality-info-box">
+                    <ol>
+                        <li>Flour with fresh wheat</li>
+                        <li>New drozzhi</li>
+                        <li>Fresh eggs</li>
+                        <li>Water from the well</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="quality-card card-down">
+                <img src="images/food-pie.png" alt="Pie" class="quality-food-img">
+                <div class="quality-info-box">
+                    <ol>
+                        <li>Flour with fresh wheat</li>
+                        <li>New drozzhi</li>
+                        <li>Fresh eggs</li>
+                        <li>Water from the well</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-image-section">
+        <img src="images/features-banner.png" alt="Why Traditional Bakery" class="full-width-banner">
+    </section>
+
+    <footer class="footer-image-section">
+        <img src="images/footer-banner.png" alt="Where How When Footer" class="full-width-banner">
+    </footer>
 
 </body>
 </html>
